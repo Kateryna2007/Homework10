@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+body {
+    background-color: #8eb0bc; 
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.news-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px; 
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; 
+}
+
+.card {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    background-color: #ccc; 
+}
+
+.content {
+    padding: 15px;
+    color: #4e4c4c;
+    line-height: 1.4;
+    font-size: 14px;
+}
+
+.content h3 {
+    margin-bottom: 8px;
+    color: #424141;
+    font-size: 16px;
+}
+.navigation {
+    max-width: 1200px;
+    margin: 0 auto 20px auto;
+    display: flex;
+    gap: 10px;
+        }
+.btn {
+    display: inline-block;
+    padding: 8px 15px;
+    background-color: #424141;
+    color: white;
+    text-decoration: none; 
+    font-size: 13px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navigation">
+        <a href="index1.html" class="btn">ДЗ2</a>
+
+    </nav>
+    <div class="news-container">
+        <div class="column">
+            <div class="card">
+                <img src="img/350x150.png" alt="350x150">
+                <div class="content">
+                    <h3>Some title</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut facilisis purus sed ipsum rhoncus, aliquet feugiat elit euismod.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="img/350x220.png" alt="350x220">
+                <div class="content">
+                    <p>Aenean feugiat dui et libero consectetur hendrerit.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="img/350x100.png" alt="350x100">
+                <div class="content">
+                    <h3>Some title</h3>
+                    <p>Mauris nec purus nec ligula euismod convallis. Vivamus ac tortor vel quam viverra tristique.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="column">
+            <div class="card">
+                <img src="img/350x100.png" alt="350x100">
+                <div class="content">
+                    <p>Aliquam ornare nulla a velit vehicula, sed dignissim nunc pharetra. Fusce in dolor eu metus cursus imperdiet.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="img/350x230.png" alt="350x230">
+                <div class="content">
+                    <h3>The title</h3>
+                    <p>In ultrices lorem id consectetur tempus. Mauris tristique enim in hendrerit dapibus.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="img/350x150.png" alt="350x150">
+                <div class="content">
+                    <p>Nulla ut justo iaculis, faucibus tortor non, blandit tortor. Quisque id lectus et ipsum bibendum mattis vitae sagittis magna.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="column">
+            <div class="card">
+                <img src="img/350x100.png" alt="350x100">
+                <div class="content">
+                    <h3>A little longer title</h3>
+                    <p>Aenean accumsan turpis gravida feugiat molestie. Aliquam ornare nulla a velit vehicula, sed dignissim nunc pharetra.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="img/350x350.png" alt="350x350">
+                <div class="content">
+                    <h3>A title</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut facilisis purus sed ipsum rhoncus, aliquet feugiat elit euismod.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="img/350x150.png" alt="350x150">
+                <div class="content">
+                    <p>Vivamus ac tortor vel quam viverra tristique. Curabitur suscipit est non mattis volutpat.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
